@@ -81,7 +81,7 @@ git config user.email
   path = .gitconfig-i
 ```
 
-### 3. ⚠️ 터미널의 403 Permission denied 오류 해결 방법
+### ⚠️ 터미널의 403 Permission denied 오류 해결 방법
 
 ```error
 remote: Permission to standon-lab/agency-portfolio.git denied to JaceKim-TheAL. 
