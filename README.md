@@ -89,7 +89,7 @@ fatal: unable to access ... error: 403
 ```
 
 - 원인: user.name과 user.email은 커밋 기록용 이름표일 뿐입니다. 실제 git push를 할 때는 Windows 자격 증명 관리자에 저장된 기존 로그인 계정(JaceKim-TheAL)으로 GitHub에 접속을 시도하기 때문에 권한 거부(403)가 발생
-- 가장 쉬운 해결책 (원격 URL에 계정 아이디 명시):
+- **가장 쉬운 해결책 (원격 URL에 계정 아이디 명시):**
 - H: 드라이브의 터미널에서 아래 명령어를 한 번만 입력해 저장소 주소(origin)에 standon 계정의 GitHub 아이디를 붙여주세요.
 ```bash
 git remote set-url origin https://standon-lab@github.com/standon-lab/agency-portfolio.git
