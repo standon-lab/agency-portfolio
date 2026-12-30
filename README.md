@@ -1,10 +1,10 @@
 # agency-portfolio 
 
-welcome
+Welcome!!
+This is the portfolio repository for Standon Agency.
 
 
-
-
+---
 ### git의 운영관리
 
 Virtual Drive
@@ -19,9 +19,16 @@ git config --local user.name "STANDON"
 git config --local user.email "standon.agencyk@gmail.com"
 ```
 
-### auto operation by virtual drive
+Check Account
+```
+git config user.name 
+git config user.email
+```
 
-### --global이 드라이브와 별개
+---
+### Auto-operation by virtual drive
+
+### 참조. --global 은 드라이브와 별개
 > git config --global 명령어를 실행하면 설정 파일이 프로젝트 폴더가 아닌 내 PC의 사용자 홈 폴더에 저장됩니다.
 - Windows: C:\Users\사용자이름\.gitconfig
 - Mac: /Users/사용자이름/.gitconfig
@@ -84,7 +91,8 @@ remote: Permission to standon-lab/agency-portfolio.git denied to JaceKim-TheAL. 
 - 가장 쉬운 해결책 (원격 URL에 계정 아이디 명시):
 - H: 드라이브의 터미널에서 아래 명령어를 한 번만 입력해 저장소 주소(origin)에 standon 계정의 GitHub 아이디를 붙여주세요.
 ```bash
-git remote set-url origin https://github.com
+git remote set-url origin https://standon-lab@github.com/standon-lab/agency-portfolio.git
+git push -u origin main
 ```
 
 - 이후 다시 git push를 실행하면 브라우저 로그인 창(Git Credential Manager)이 새로 뜹니다. 
