@@ -84,7 +84,8 @@ git config user.email
 ### 3. ⚠️ 터미널의 403 Permission denied 오류 해결 방법
 
 ```error
-remote: Permission to standon-lab/agency-portfolio.git denied to JaceKim-TheAL. fatal: unable to access ... error: 403
+remote: Permission to standon-lab/agency-portfolio.git denied to JaceKim-TheAL. 
+fatal: unable to access ... error: 403
 ```
 
 - 원인: user.name과 user.email은 커밋 기록용 이름표일 뿐입니다. 실제 git push를 할 때는 Windows 자격 증명 관리자에 저장된 기존 로그인 계정(JaceKim-TheAL)으로 GitHub에 접속을 시도하기 때문에 권한 거부(403)가 발생
